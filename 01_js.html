@@ -39,7 +39,7 @@
     </style>
 </head>
 <body>
-    <div class="box ">
+    <div class="box tv">
 
     </div>
 
@@ -51,7 +51,50 @@
 
 
 
+    <script>
+        //1.bind 綁定
+            //tv,red,green,yellow
 
+            let tv = document.querySelector('.tv');
+            let redBtn = document.querySelector('.red-btn');
+            let greenBtn = document.querySelector('.green-btn');
+            let yellowBtn = document.querySelector('.yellow-btn');
+        
+        //按F12 Console 可以查看 有沒有顯示類似php echo()
+            console.log('tv',tv);
+            console.log('redBtn',redBtn);
+            console.log('greenBtn',greenBtn);
+            console.log('yellowBtn',yellowBtn);
+            
+        //2.action 動作
+        //按下red,green,yellow
+        //tv變色
+
+        //function(){執行動作}
+        //紅色按鈕.事件方法('按下','做什麼()'{});
+
+        redBtn.addEventListener('click',function(){
+            console.log('redBtn click ok');
+
+            //電視.設定attr('class','改成我要的內容')
+            tv.setAttribute('class','box tv red-btn')
+        });
+
+        greenBtn.addEventListener('click',function(){
+            console.log('greenBtn click ok');
+
+            tv.setAttribute('class','box tv green-btn')
+        });
+
+        yellowBtn.addEventListener('click',function(){
+            console.log('yellowBtn click ok');
+
+            tv.setAttribute('class','box tv yellow-btn')
+        });
+
+
+
+    </script>
 
 
 
